@@ -1,6 +1,6 @@
 {
   "source": "https://dcd.aikatsu.com/encore/cardlist/",
-  "checkedAt": "2026-12-09T05:21:50.055708+00:00",
+  "checkedAt": "2026-12-10T09:14:43.957089+00:00",
   "cards": [
     {
       "id": "E1-01_PR",
@@ -1198,6 +1198,48 @@
       "appealPoints": null
     },
     {
+      "id": "E2-01_PR",
+      "name": "名称確認中（E2-01_PR）",
+      "rarityCode": "PR",
+      "rarity": "プレミアムレア",
+      "cardType": "第2弾",
+      "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-01_PR.webp",
+      "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-01_PR_b.webp",
+      "character": "確認中",
+      "type": "確認中",
+      "brand": "確認中",
+      "category": "確認中",
+      "appealPoints": null
+    },
+    {
+      "id": "E2-02_PR",
+      "name": "名称確認中（E2-02_PR）",
+      "rarityCode": "PR",
+      "rarity": "プレミアムレア",
+      "cardType": "第2弾",
+      "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-02_PR.webp",
+      "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-02_PR_b.webp",
+      "character": "確認中",
+      "type": "確認中",
+      "brand": "確認中",
+      "category": "確認中",
+      "appealPoints": null
+    },
+    {
+      "id": "E2-03_PR",
+      "name": "名称確認中（E2-03_PR）",
+      "rarityCode": "PR",
+      "rarity": "プレミアムレア",
+      "cardType": "第2弾",
+      "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-03_PR.webp",
+      "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-03_PR_b.webp",
+      "character": "確認中",
+      "type": "確認中",
+      "brand": "確認中",
+      "category": "確認中",
+      "appealPoints": null
+    },
+    {
       "id": "E2-04_R",
       "name": "名称確認中（E2-04_R）",
       "rarityCode": "R",
@@ -1387,6 +1429,34 @@
       "cardType": "第2弾",
       "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-17_N.webp",
       "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-17_N_b.webp",
+      "character": "確認中",
+      "type": "確認中",
+      "brand": "確認中",
+      "category": "確認中",
+      "appealPoints": null
+    },
+    {
+      "id": "E2-19_PR",
+      "name": "名称確認中（E2-19_PR）",
+      "rarityCode": "PR",
+      "rarity": "プレミアムレア",
+      "cardType": "第2弾",
+      "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-19_PR.webp",
+      "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-19_PR_b.webp",
+      "character": "確認中",
+      "type": "確認中",
+      "brand": "確認中",
+      "category": "確認中",
+      "appealPoints": null
+    },
+    {
+      "id": "E2-20_PR",
+      "name": "名称確認中（E2-20_PR）",
+      "rarityCode": "PR",
+      "rarity": "プレミアムレア",
+      "cardType": "第2弾",
+      "front": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-20_PR.webp",
+      "back": "https://dcd.aikatsu.com/encore/images/cardlist/card/E2-20_PR_b.webp",
       "character": "確認中",
       "type": "確認中",
       "brand": "確認中",
